@@ -1,0 +1,11 @@
+@TodoList.Api_HostAddress = http://localhost:5108
+
+GET {{TodoList.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TodoList.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
