@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 using TodoList.Api.Data;
+using TodoList.Api.Endpoints;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -23,5 +24,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.MapTodosEndpoints();
 
 app.Run();
